@@ -1,0 +1,16 @@
+<table border="1">
+  <thead>
+    <th>Nome</th>
+    <th>Marca</th>
+    <th>Ano</th>
+  </thead>
+  <tbody>
+    @for (carro of lista; track $index) {
+      <tr>
+        <td>{{ carro.modelo }}</td>
+        <td>{{ carro.marca }}</td>
+        <td>{{ carro.ano }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
